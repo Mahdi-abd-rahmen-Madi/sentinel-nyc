@@ -1,0 +1,368 @@
+{
+  ".specify/extensions.yml": {
+    "mtime": 1795770110.9271142,
+    "seen": 1796926304.2692294,
+    "ast_hash": "b524ce82a075e29c303d0aef22dcb3cc",
+    "semantic_hash": ""
+  },
+  ".specify/extensions/bug/extension.yml": {
+    "mtime": 1795769228.626913,
+    "seen": 1796926304.2692294,
+    "ast_hash": "39256955d5b5500fe4b6ec33d7a99869",
+    "semantic_hash": ""
+  },
+  ".specify/init-options.json": {
+    "mtime": 1795769267.7480376,
+    "seen": 1796926304.2692294,
+    "ast_hash": "34536214e322fc68639a0d332aa21756",
+    "semantic_hash": ""
+  },
+  ".specify/integration.json": {
+    "mtime": 1795769267.6433482,
+    "seen": 1796926304.2692294,
+    "ast_hash": "199c93ccadf260c56a3fd66e7649e9b7",
+    "semantic_hash": ""
+  },
+  ".specify/integrations/agy.manifest.json": {
+    "mtime": 1795769267.63788,
+    "seen": 1796926304.2692294,
+    "ast_hash": "01f6b475ea104de02a8349a2cb8a48a2",
+    "semantic_hash": ""
+  },
+  ".specify/integrations/speckit.manifest.json": {
+    "mtime": 1795769267.7253156,
+    "seen": 1796926304.2692294,
+    "ast_hash": "f001ba88ebc45c33b20e7db0dd66a7e9",
+    "semantic_hash": ""
+  },
+  ".specify/memory/.constitution-template.json": {
+    "mtime": 1795769267.7550442,
+    "seen": 1796926304.2692294,
+    "ast_hash": "7e3332a78cec1722b4351c6bf52dfc51",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/check-prerequisites.ps1": {
+    "mtime": 1795769267.6787207,
+    "seen": 1796926304.2692294,
+    "ast_hash": "aaa83b9a6ab2e4bc1e84cf01c2a4b90e",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/common.ps1": {
+    "mtime": 1795769267.6837244,
+    "seen": 1796926304.2692294,
+    "ast_hash": "2ae64003539cc9ebae36bf2e5f430300",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/create-new-feature.ps1": {
+    "mtime": 1795769267.6877284,
+    "seen": 1796926304.2692294,
+    "ast_hash": "ba7f4efc4151a43378557a691198c734",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/markdown_sections.py": {
+    "mtime": 1795769267.704746,
+    "seen": 1796926304.2692294,
+    "ast_hash": "858a09f7b496c61d2a70c9b04b21c837",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/resolve-template.ps1": {
+    "mtime": 1795769267.6917317,
+    "seen": 1796926304.2692294,
+    "ast_hash": "6f12640dd9dd7200e15605b50a43619e",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/setup-plan.ps1": {
+    "mtime": 1795769267.6957352,
+    "seen": 1796926304.2692294,
+    "ast_hash": "9997a1c82ef96acbfb6b224ad5285070",
+    "semantic_hash": ""
+  },
+  ".specify/scripts/powershell/setup-tasks.ps1": {
+    "mtime": 1795769267.6997387,
+    "seen": 1796926304.2692294,
+    "ast_hash": "a64e6c2fbd9b79104d94c266f0f435d0",
+    "semantic_hash": ""
+  },
+  ".specify/workflows/speckit/workflow.yml": {
+    "mtime": 1795769228.8659139,
+    "seen": 1796926304.2692294,
+    "ast_hash": "7286e2a3660b3c71fdcbfd2f751f2bce",
+    "semantic_hash": ""
+  },
+  ".specify/workflows/workflow-registry.json": {
+    "mtime": 1795769267.7440326,
+    "seen": 1796926304.2692294,
+    "ast_hash": "16b9028ca7b26cf419231000512f87cf",
+    "semantic_hash": ""
+  },
+  "backend/app/__init__.py": {
+    "mtime": 1796926067.644403,
+    "seen": 1796926304.2692294,
+    "ast_hash": "793d61b14129bb53d1140fa08f0733ee",
+    "semantic_hash": ""
+  },
+  "backend/app/main.py": {
+    "mtime": 1797076180.6689093,
+    "seen": 1797076333.8176098,
+    "ast_hash": "94f367864019d0dd1548fc1c848bb2ab",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas.py": {
+    "mtime": 1797076164.8501365,
+    "seen": 1797076333.8176098,
+    "ast_hash": "a43d6bf2facafd64b4c8141a45e8f441",
+    "semantic_hash": ""
+  },
+  "backend/app/spatial.py": {
+    "mtime": 1797076164.967826,
+    "seen": 1797076333.8176098,
+    "ast_hash": "8de976504a642251fa3ab483a49376ac",
+    "semantic_hash": ""
+  },
+  "backend/pyproject.toml": {
+    "mtime": 1797627748.953964,
+    "seen": 1797627931.6953797,
+    "ast_hash": "828a12159d92adcb30831cb8e4e4ff52",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_api.py": {
+    "mtime": 1797076165.1297169,
+    "seen": 1797076333.8176098,
+    "ast_hash": "f07a0fe048c3c408e85f7bf7b5538f3a",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1797076195.7790973,
+    "seen": 1797076333.8176098,
+    "ast_hash": "4a501101c588b17c7ee38cb8ec8ff390",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.tsx": {
+    "mtime": 1797627728.2084491,
+    "seen": 1797627931.6953797,
+    "ast_hash": "c7ae876f4cd76c3b7adc05eacba513ea",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/gisClient.ts": {
+    "mtime": 1797627629.960276,
+    "seen": 1797627931.6953797,
+    "ast_hash": "4272c3f1ac8a4bb1bac77a48cd97874f",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Sidebar.tsx": {
+    "mtime": 1797627728.116896,
+    "seen": 1797627931.6953797,
+    "ast_hash": "c89b79cc83c8caa69e08b929b6bece48",
+    "semantic_hash": ""
+  },
+  "frontend/src/engines/MapLibreDeckEngine.tsx": {
+    "mtime": 1797076818.5519843,
+    "seen": 1797627931.6953797,
+    "ast_hash": "23b07fb991a631550f0aa8f209248bee",
+    "semantic_hash": ""
+  },
+  "frontend/src/engines/mapStyle.ts": {
+    "mtime": 1797076786.2524586,
+    "seen": 1797076799.5119286,
+    "ast_hash": "fc4aa7978bb9019dd4756e88056cac59",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.tsx": {
+    "mtime": 1797076195.972881,
+    "seen": 1797076333.8176098,
+    "ast_hash": "ebcd86ab478d79ffac6f7de651f9d04e",
+    "semantic_hash": ""
+  },
+  "frontend/src/styles/index.css": {
+    "mtime": 1797627684.1101773,
+    "seen": 1797627931.6953797,
+    "ast_hash": "cde76aa4eccd0a171ed0dab293686b9c",
+    "semantic_hash": ""
+  },
+  "frontend/src/types/gis.ts": {
+    "mtime": 1797076786.1451824,
+    "seen": 1797076799.5119286,
+    "ast_hash": "f8ef628b0ee15f46c2092e00aa6a42aa",
+    "semantic_hash": ""
+  },
+  "frontend/tsconfig.json": {
+    "mtime": 1796926112.7971587,
+    "seen": 1796926304.2692294,
+    "ast_hash": "aadb02862344095776d7990d64a854c1",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1797627629.991742,
+    "seen": 1797627931.6953797,
+    "ast_hash": "bade216ee9a951afeda97e4c817ec35e",
+    "semantic_hash": ""
+  },
+  ".agents/rules/project-harness.md": {
+    "mtime": 1797627748.9934762,
+    "seen": 1797627931.6953797,
+    "ast_hash": "32e349516fdffe61c665ac334c774d1b",
+    "semantic_hash": ""
+  },
+  ".specify/extensions/bug/README.md": {
+    "mtime": 1795769228.626913,
+    "seen": 1796926304.2692294,
+    "ast_hash": "bbf1aea4bfe6960c4d6e0ecf507be502",
+    "semantic_hash": ""
+  },
+  ".specify/extensions/bug/commands/speckit.bug.assess.md": {
+    "mtime": 1795769228.6455717,
+    "seen": 1796926304.2692294,
+    "ast_hash": "b2d88225c6acca5d91fce0e8ef849f12",
+    "semantic_hash": ""
+  },
+  ".specify/extensions/bug/commands/speckit.bug.fix.md": {
+    "mtime": 1795769228.6465738,
+    "seen": 1796926304.2692294,
+    "ast_hash": "8e8490b5aef9f9cdd8bc5d557252c1fe",
+    "semantic_hash": ""
+  },
+  ".specify/extensions/bug/commands/speckit.bug.test.md": {
+    "mtime": 1795769228.647574,
+    "seen": 1796926304.2692294,
+    "ast_hash": "b120d45efa15c181b90b494ad0e7e935",
+    "semantic_hash": ""
+  },
+  ".specify/memory/constitution.md": {
+    "mtime": 1796926007.4182587,
+    "seen": 1796926304.2692294,
+    "ast_hash": "bc5e4abe33d70d15e9724738b0a9f9eb",
+    "semantic_hash": ""
+  },
+  ".specify/specs/001-webgl-gis-playground/spec.md": {
+    "mtime": 1796926021.268982,
+    "seen": 1796926304.2692294,
+    "ast_hash": "b81a6371773470d9cc43a1856fc00b70",
+    "semantic_hash": ""
+  },
+  ".specify/templates/checklist-template.md": {
+    "mtime": 1795769267.7077484,
+    "seen": 1796926304.2692294,
+    "ast_hash": "5af23404f7e1314e93fab2bcfcfa5c23",
+    "semantic_hash": ""
+  },
+  ".specify/templates/constitution-template.md": {
+    "mtime": 1795769267.709749,
+    "seen": 1796926304.2692294,
+    "ast_hash": "dcefb6b60e7cb3db2e966977b6f02f18",
+    "semantic_hash": ""
+  },
+  ".specify/templates/plan-template.md": {
+    "mtime": 1795769267.7127519,
+    "seen": 1796926304.2692294,
+    "ast_hash": "311db0670c3d19d2f5b781de97529b79",
+    "semantic_hash": ""
+  },
+  ".specify/templates/spec-template.md": {
+    "mtime": 1795769267.7159276,
+    "seen": 1796926304.2692294,
+    "ast_hash": "45ac8538bc1220324c9f0d610145b53f",
+    "semantic_hash": ""
+  },
+  ".specify/templates/tasks-template.md": {
+    "mtime": 1795769267.719932,
+    "seen": 1796926304.2692294,
+    "ast_hash": "f8b4f62d384defa0a559bdbbaacb0540",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797627749.3661869,
+    "seen": 1797627931.6953797,
+    "ast_hash": "076b97bc4e798ecb537d2b7374585be0",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1797627684.0652416,
+    "seen": 1797627931.6953797,
+    "ast_hash": "d20642cfbc42b735c89575668b1340ba",
+    "semantic_hash": ""
+  },
+  "backend/data/nyc_buildings.json": {
+    "mtime": 1796927169.0003119,
+    "seen": 1796927270.074311,
+    "ast_hash": "805cfd0e41d28d8ffd80b52e99a428f6",
+    "semantic_hash": ""
+  },
+  "backend/data/nypd_crime.json": {
+    "mtime": 1797076125.60129,
+    "seen": 1797076333.8176098,
+    "ast_hash": "e668b57e315cbf62378d48127e57adef",
+    "semantic_hash": ""
+  },
+  "backend/scripts/fetch_nyc_data.py": {
+    "mtime": 1797076117.222206,
+    "seen": 1797076333.8176098,
+    "ast_hash": "940807970f39b695efa8c49e69ec047d",
+    "semantic_hash": ""
+  },
+  ".specify/specs/002-nyc-real-data/spec.md": {
+    "mtime": 1796926817.8236332,
+    "seen": 1796926937.7843218,
+    "ast_hash": "5f5bc75b5fb1fd9aa15727e5df9cb08b",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/IncidentInspector.tsx": {
+    "mtime": 1797076300.170865,
+    "seen": 1797076333.8176098,
+    "ast_hash": "ad524e41c26aca79ebcfcccd3e413ede",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/TimelineScrubber.tsx": {
+    "mtime": 1797627728.161469,
+    "seen": 1797627931.6953797,
+    "ast_hash": "a5732b5c87c962f13604060438f2c91e",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/TopBar.tsx": {
+    "mtime": 1797627684.160058,
+    "seen": 1797627931.6953797,
+    "ast_hash": "1363677eb384dc74778efc48db6abede",
+    "semantic_hash": ""
+  },
+  ".specify/specs/003-nyc-crime-safety-intel/spec.md": {
+    "mtime": 1797076117.1331651,
+    "seen": 1797076333.8176098,
+    "ast_hash": "fc66c2b235158d6cb8159c8d5a9919ba",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy-pages.yml": {
+    "mtime": 1797627749.2869196,
+    "seen": 1797627931.6953797,
+    "ast_hash": "a77706cdb87b4193a96fd6e1d02a21f9",
+    "semantic_hash": ""
+  },
+  "frontend/public/data/crimes.json": {
+    "mtime": 1797627608.460254,
+    "seen": 1797627931.6953797,
+    "ast_hash": "5fa4849e2150474c25281b89d388166a",
+    "semantic_hash": ""
+  },
+  "frontend/public/data/overview.json": {
+    "mtime": 1797627608.4520493,
+    "seen": 1797627931.6953797,
+    "ast_hash": "b7d4750b904a1c19e85fafb3299963fe",
+    "semantic_hash": ""
+  },
+  "frontend/src/vite-env.d.ts": {
+    "mtime": 1797627773.157602,
+    "seen": 1797627931.6953797,
+    "ast_hash": "0352474ba2918efe13895edbc3780d94",
+    "semantic_hash": ""
+  },
+  "docs/demo.png": {
+    "mtime": 1797627882.0057738,
+    "seen": 1797627931.6953797,
+    "ast_hash": "ec19d9859f85b4ab7899b267d6595d81",
+    "semantic_hash": ""
+  },
+  "frontend/package-lock.json": {
+    "mtime": 1796926158.3403697,
+    "seen": 1796926304.2692294,
+    "ast_hash": "dcdfb401b38f2b9381e292ff63baddc6",
+    "semantic_hash": ""
+  }
+}
